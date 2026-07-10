@@ -1,0 +1,41 @@
+# Raw data - never commit patient/claims data
+data/*.csv
+
+# SSH keys - generated locally, never commit
+fraud-detection-key
+fraud-detection-key.pub
+*.pem
+*.ppk
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Terraform - state, cache, secrets, everything workspace-related
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/*.tfstate.backup
+terraform/crash.log
+terraform/crash.*.log
+terraform/*.tfvars
+terraform/*.tfvars.json
+terraform/override.tf
+terraform/override.tf.json
+terraform/*_override.tf
+terraform/*_override.tf.json
+terraform/.terraformrc
+terraform/terraform.rc
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/

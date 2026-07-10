@@ -1,0 +1,4 @@
+-r ../app/requirements.txt
+imbalanced-learn==0.13.0
+matplotlib==3.9.2
+seaborn==0.13.2

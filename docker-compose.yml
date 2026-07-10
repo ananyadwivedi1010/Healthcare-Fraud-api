@@ -1,0 +1,8 @@
+services:
+  fraud-api:
+    build: ./app
+    image: ${DOCKERHUB_USERNAME}/fraud-detection-api:latest
+    container_name: fraud-api
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
