@@ -47,5 +47,7 @@ jobs:
           script: |
             cd /home/ubuntu/Healthcare-Fraud-api
             echo "DOCKERHUB_USERNAME=${{ secrets.DOCKERHUB_USERNAME }}" > .env
-            docker compose pull
-            docker compose up -d
+             docker system prune -af
+             docker compose pull
+             docker compose down
+             docker compose up -d
