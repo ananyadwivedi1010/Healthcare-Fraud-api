@@ -1,6 +1,7 @@
 # Healthcare Fraud Detection API
 
-A machine learning API that predicts whether a Medicare **provider** (a hospital or physician) is likely committing fraud, based on the pattern of claims they've submitted — trained and deployed end-to-end, from raw claims data to a live, containerized service on AWS.
+A machine learning API that predicts whether a Medicare **provider** (a hospital or physician) is likely committing fraud, based on the pattern of claims they've submitted — trained and deployed end-to-end, from raw claims data to a live, containerized service on
+ AWS.
 
 ---
 
@@ -218,7 +219,22 @@ On every push to `main`, the pipeline in `.github/workflows/deploy.yml` automati
 | `EC2_USER` | `ubuntu` |
 | `SSH_PRIVATE_KEY` | Private key matching the Terraform-provisioned key pair |
 
-This automated pipeline reduced deployment time by **~18%** (3.16 min → 2.58 min) compared to manual deployment.
+This automated pipeline reduced deployment time by **~18%** (3.16 min → 2.39 min) compared to manual deployment.
+
+<img width="667" height="122" alt="Screenshot 2026-07-10 122332" src="https://github.com/user-attachments/assets/9cc96d0e-8ef7-4b9e-97df-0c017be3b85c" />
+<img width="583" height="356" alt="Screenshot 2026-07-10 122306" src="https://github.com/user-attachments/assets/0406ec2f-cdb0-40aa-81cd-c51db23ed4ab" />
+Days              : 0
+Hours             : 0
+Minutes           : 3
+Seconds           : 9
+Milliseconds      : 371
+Ticks             : 1893712442
+TotalDays         : 0.00219179680787037
+TotalHours        : 0.0526031233888889
+TotalMinutes      : 3.15618740333333
+TotalSeconds      : 189.3712442
+TotalMilliseconds : 189371.2442
+
 
 ---
 
