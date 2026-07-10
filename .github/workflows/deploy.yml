@@ -49,5 +49,5 @@ jobs:
             echo "DOCKERHUB_USERNAME=${{ secrets.DOCKERHUB_USERNAME }}" > .env
              docker system prune -af
              docker compose pull
-             docker compose down
+             docker rm -f fraud-api || true
              docker compose up -d
