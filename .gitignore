@@ -43,3 +43,5 @@ terraform/terraform.rc
 .DS_Store
 Thumbs.db
 .vscode/
+
+# CI/CD deployment timing test
