@@ -1,7 +1,5 @@
 locals {
-  # terraform.workspace is "default", "dev", or "prod" depending on
-  # `terraform workspace select <name>`
-  workspace = terraform.workspace == "default" ? "dev" : terraform.workspace
+  workspace = terraform.workspace
 }
 
 # Latest Ubuntu 22.04 AMI, so we don't have to hardcode an AMI ID per region
